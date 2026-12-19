@@ -68,3 +68,7 @@ Reattaching from UTM's USB menu (disconnect, then connect) does work.
 with `utmctl` from the Mac. **It currently fails** because of the above, and
 is kept here in case a UTM update or a fix for the card-reader interface
 makes it work.
+
+## License
+
+[MIT](LICENSE)
