@@ -1,0 +1,3 @@
+# D-Link DWM-222: the QMI control port times out under UTM USB passthrough,
+# which stalls ModemManager setup. Skip it so MM uses the AT ports directly.
+ACTION=="add|change", SUBSYSTEM=="usbmisc", KERNEL=="cdc-wdm*", ATTRS{idVendor}=="2001", ATTRS{idProduct}=="7e35", ENV{ID_MM_PORT_IGNORE}="1"
